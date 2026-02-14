@@ -1,0 +1,8 @@
+# Model configuration for Vicuna 13B v1.3
+# Update model_name to point to your model or a HuggingFace model ID
+
+llm_name: vicuna
+model_name: lmsys/vicuna-13b-v1.3
+load_8bit: false
+trust_remote_code: false
+# auth_token: <your-hf-token>  # Uncomment if model requires authentication
